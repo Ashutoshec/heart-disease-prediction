@@ -1,0 +1,11 @@
+model,cv_auc,parameters
+stacking,0.8845220558762226,{}
+logistic,0.8825554653679653,{'logisticregression__C': 0.1}
+forest,0.880840398027898,{'randomforestclassifier__max_depth': 4}
+boosting,0.8711518708914541,{'gradientboostingclassifier__max_depth': 1}
+svm,0.8623627144460478,{'svc__C': 1}
+knn,0.859836084054834,{'kneighborsclassifier__n_neighbors': 21}
+lightgbm,0.8465490720699054,{'lgbmclassifier__num_leaves': 7}
+xgboost,0.8411623677248677,{'xgbclassifier__max_depth': 2}
+tree,0.8107608826358825,{'decisiontreeclassifier__max_depth': 2}
+dummy,0.5,{}
